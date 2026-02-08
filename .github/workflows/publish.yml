@@ -95,7 +95,6 @@ jobs:
             OSX_TAR=${{ matrix.OSX_TAR || 'MacOSX11.1.sdk.tar.xz' }}
             OSX_VERSION_MIN=${{ matrix.OSX_VERSION_MIN || '10.14' }}
           tags: |
-            ${{ env.IMAGE_NAME }}:${{ matrix.tag }}
             ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           provenance: true
