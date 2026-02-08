@@ -90,6 +90,7 @@ jobs:
           context: .
           file: ${{ matrix.dockerfile }}
           push: true
+          platforms: linux/amd64,linux/arm64
           build-args: |
             DOCKER_TAG=${{ matrix.tag }}
             OSX_TAR=${{ matrix.OSX_TAR || 'MacOSX11.1.sdk.tar.xz' }}
